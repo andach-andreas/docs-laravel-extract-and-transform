@@ -1,0 +1,58 @@
+/**
+ * Any CSS included here will be global. The classic template
+ * bundles Infima by default. Infima is a CSS framework designed to
+ * work well for content-centric websites.
+ */
+
+@import url('https://api.fontshare.com/v2/css?f[]=supreme@501,2,800,400,401,200,100,300,101,301,500,201,801,1,701,700&f[]=technor@300,1,600,200,400,700,500,900&display=swap');
+
+h1, h2, h3, h4, .card-header {
+  font-family: "Technor", sans-serif;
+}
+
+/* You can override the default Infima variables here. */
+:root {
+  --ifm-font-family-base: "Supreme", sans-serif;
+  --ifm-color-primary: #015379;           /* Andach Blue */
+  --ifm-color-secondary: #ffffff;
+  --ifm-color-success: #628B48;
+  --ifm-color-info: #015379;
+  --ifm-color-warning: #F3C677;
+  --ifm-color-danger: #B33F62;
+
+  --ifm-code-font-size: 95%;
+  --ifm-background-color: #f1f5f9;          /* slate-100 */
+  --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.1);
+
+  --ifm-footer-color: #64748B;              /* slate-500 */
+  /*--ifm-footer-link-color: #93c5fd;*/
+  --ifm-footer-link-hover-color: #015379;
+
+  --ifm-navbar-background-color: #f8fafc;   /* slate-50 */
+  --ifm-navbar-link-color: #1e293b;         /* slate-800 */
+  --ifm-navbar-link-hover-color: #015379;
+
+  --ifm-code-background: #F3C677;
+}
+
+/* For readability concerns, you should choose a lighter palette in dark mode. */
+[data-theme='dark'] {
+  --ifm-color-primary: #F3C677;
+  --ifm-color-secondary: #ffffff;
+  --ifm-color-success: #628B48;
+  --ifm-color-info: #015379;
+  --ifm-color-warning: #F3C677;
+  --ifm-color-danger: #B33F62;
+
+  --ifm-code-font-size: 95%;
+  --ifm-background-color: #1e293b;
+  --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.3);
+
+  --ifm-footer-color: #e5e7eb;
+  --ifm-footer-link-color: #93c5fd;
+  --ifm-footer-link-hover-color: #bfdbfe;
+
+  --ifm-navbar-background-color: #0f172a;   /* slate-900 */
+  --ifm-navbar-link-color: #e5e7eb;
+  --ifm-navbar-link-hover-color: #F3C677;
+}
